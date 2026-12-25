@@ -1,0 +1,8 @@
+.venv-*/
+__pycache__/
+airflow_home/
+mlflow_store/
+logs/
+data/
+.ipynb_checkpoints/
+*.zip

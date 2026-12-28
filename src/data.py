@@ -10,8 +10,7 @@ def prepare_data() -> None:
     DATA_DIR.mkdir(exist_ok=True)
     raw_path = DATA_DIR / "housing.csv"
 
-    # Use the Kaggle file if the notebook already downloaded it,
-    # otherwise download the public copy of the same file.
+    # Use the Kaggle dataset,
     if not raw_path.exists():
         pd.read_csv(DATA_URL).to_csv(raw_path, index=False)
 

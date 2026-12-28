@@ -31,7 +31,7 @@ and R2 rather than accuracy or F1. The run with the lowest validation RMSE wins.
 It is then scored once on the test set and registered as
 `house-price-model@champion`.
 
-## Run it (Linux, macOS, WSL2 or Google Colab)
+## Run it 
 
 Open `house_price_mlops.ipynb` in Google Colab and run every cell in order. To run by hand, from this folder:
 

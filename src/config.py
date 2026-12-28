@@ -12,11 +12,8 @@ DATA_DIR = ROOT / "data"
 
 # Dataset: California Housing Prices from Kaggle
 # https://www.kaggle.com/datasets/camnugent/california-housing-prices
-# The notebook downloads it from Kaggle into data/housing.csv. If that file is
-# missing, src/data.py downloads this public copy of the same CSV instead.
-DATA_URL = (
-    "https://raw.githubusercontent.com/ageron/handson-ml2/"
-    "master/datasets/housing/housing.csv"
+# The notebook downloads it from Kaggle into data/housing.csv.
+
 )
 
 # Address of the MLflow tracking server, which stores runs and models.
